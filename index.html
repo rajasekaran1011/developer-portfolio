@@ -1,57 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajasekar B | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rajasekar B — entry-level Python developer. Explore FastAPI and MySQL backend projects, SQL and Power BI analytics, skills, and resume.">
+  <meta name="theme-color" content="#0e1524">
+  <title>Rajasekar B | Python Developer Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='64' height='64' rx='14' fill='%2316cbb4'/%3E%3Ctext x='32' y='41' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%230e1524'%3ERB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="motion.js"></script>
+  <script defer src="scene-effects.js"></script>
+  <script defer src="cinema.js"></script>
 </head>
 <body>
-    <h1>Rajasekar B</h1>
-    <p>Python Developer</p>
+  <div class="cinema-layer" aria-hidden="true"><canvas id="cinema-gl"></canvas><canvas id="cinema-fallback"></canvas><div class="cinema-shade"></div></div>
+  <div class="cinema-hud"><div class="cinema-identity"><span class="cinema-mark" aria-hidden="true"></span><span><b id="cinema-chapter">INTRO</b><small id="cinema-object">PARTICLE SPHERE</small></span></div><button type="button" id="cinema-switch" aria-pressed="true">3D ON</button></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a href="#top" class="brand" aria-label="Rajasekar B, home"><span class="monogram">RB</span> RAJASEKAR B</a>
+      <nav aria-label="Main navigation">
+        <a href="#top">Home</a><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero-stage cine-chapter" id="top" data-scene="0">
+      <canvas id="hero-particles" aria-hidden="true"></canvas>
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span class="status-dot"></span> RAJASEKAR B &nbsp; / &nbsp; TIRUNELVELI, INDIA</p>
+          <h1>PYTHON<br>DEVELOPER<span class="hero-period">.</span></h1>
+          <p class="role">BACKEND DEVELOPMENT <span class="role-divider">/</span> DATA ANALYTICS</p>
+          <p class="intro">Building database-driven applications and solving practical problems with Python, FastAPI and MySQL.</p>
+          <div class="buttons"><a class="button primary magnetic" href="#projects">Explore my work</a><a class="button secondary magnetic" href="resume.pdf" download="Rajasekar_B_Resume.pdf">Download Resume</a></div>
+          <div class="socials">
+            <a href="https://github.com/rajasekaran1011" target="_blank" rel="noopener noreferrer">GitHub</a><span></span>
+            <a href="https://www.linkedin.com/in/raja-sekar-b91776296/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span></span>
+            <a href="mailto:rajasekarb869@gmail.com">Email</a>
+          </div>
+        </div>
+        <figure class="hero-portrait" data-tilt>
+          <div class="portrait-orbit"></div>
+          <div class="ring-system" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="profile.jpg" alt="Portrait of Rajasekar B" width="1254" height="1254" fetchpriority="high">
+          <div class="float-chip float-a" aria-hidden="true"><small>LANGUAGE</small><strong>PYTHON</strong><span class="chip-indicator"></span></div>
+          <div class="float-chip float-b" aria-hidden="true"><small>BACKEND</small><strong>FASTAPI</strong><span class="chip-indicator"></span></div>
+          <figcaption><span class="status-dot"></span> AVAILABLE FOR ENTRY-LEVEL IT ROLES</figcaption>
+          <p class="motion-hint">MOVE YOUR CURSOR TO EXPLORE</p>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap manifesto cine-chapter" id="introduction" data-scene="1">
+      <p class="eyebrow">INTRODUCTION</p>
+      <p class="manifesto-copy">I'm Rajasekar. I bring <span>business understanding</span> and <span>technical curiosity</span> together to build APIs, work with databases and turn data into meaningful insights.</p>
+      <a class="project-link" href="#about">More about me</a>
+    </section>
+    <section class="wrap motion-exhibit cine-chapter" id="motion" data-scene="2" aria-labelledby="motion-title">
+      <div class="motion-copy"><p class="eyebrow">INTERACTIVE TECHNOLOGY STACK</p><h2 id="motion-title">CODE IN<br> MOTION.</h2><p>Explore the technologies behind my work. Rotate the model, select a skill, and discover how the pieces fit together.</p>
+      <div class="tech-controls" role="group" aria-label="Technology focus"><button class="tech-option active" type="button" data-tech="python" aria-pressed="true">Python</button><button class="tech-option" type="button" data-tech="api" aria-pressed="false">FastAPI</button><button class="tech-option" type="button" data-tech="sql" aria-pressed="false">MySQL</button><button class="tech-option" type="button" data-tech="bi" aria-pressed="false">Power BI</button></div>
+      <p class="tech-detail" id="tech-detail" aria-live="polite"><strong>Python</strong> — application logic, validation and data processing.</p></div>
+      <div class="motion-object"><div class="object-toolbar"><span>LIVE 3D VISUAL</span><button id="motion-toggle" type="button" aria-pressed="false">Pause rotation</button></div><canvas id="tech-model" width="700" height="500" aria-label="Interactive 3D technology model. Use the rotate controls or drag to rotate."></canvas><div class="object-bottom"><span>DRAG TO ROTATE</span><div><button id="rotate-left" type="button" aria-label="Rotate model left">Rotate left</button><button id="rotate-right" type="button" aria-label="Rotate model right">Rotate right</button></div></div></div>
+    </section>
+    <div class="wrap"><div class="credential-strip"><span><b>2025</b> B.Com graduate</span><span><b>IBM</b> Data Analytics certified</span><span><b>2</b> featured technical projects</span></div></div>
+    <section id="projects" class="wrap section cine-chapter" data-scene="3">
+      <div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2>PROJECTS.</h2></div><p>From creating backend endpoints to analysing business data, each project demonstrates a practical skill.</p></div>
+      <div class="projects-grid">
+        <article class="project-card" data-tilt>
+          <div class="project-visual api-visual live-project">
+            <div class="mock-header"><span>Job Application Tracker API</span><span>REST</span></div>
+            <button class="api-row get active" data-operation="GET" aria-pressed="true"><b>GET</b><span>/applications</span><small>List</small></button>
+            <button class="api-row post" data-operation="POST" aria-pressed="false"><b>POST</b><span>/applications</span><small>Create</small></button>
+            <button class="api-row patch" data-operation="PATCH" aria-pressed="false"><b>PATCH</b><span>/applications/{id}</span><small>Update</small></button>
+            <button class="api-row delete" data-operation="DELETE" aria-pressed="false"><b>DELETE</b><span>/applications/{id}</span><small>Remove</small></button>
+            <div class="api-stage"><div class="api-pipeline" aria-hidden="true"><span>CLIENT</span><i></i><span>API</span><i></i><span>MYSQL</span></div><div class="api-result"><span id="api-demo-status">200 OK</span><code id="api-demo-result">[{"id":1,"status":"Applied"}]</code></div></div>
+            <div class="visual-caption">Click a method to see an illustrative API response.</div>
+          </div>
+          <div class="card-content"><div class="project-meta"><span class="type">BACKEND DEVELOPMENT</span><span>Dec 2026</span></div>
+            <h3>Job Application Tracker API</h3>
+            <p>Designed a REST API for recording job applications and tracking their status, with persistent storage in MySQL and validated requests.</p>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>MySQL</span><span>Pydantic</span><span>Swagger UI</span></div>
+            <details><summary>Implementation highlights</summary><ul><li>Built endpoints for create, read, update and delete operations.</li><li>Used parameterized SQL and environment-based database configuration.</li><li>Tested endpoints through Swagger UI and uploaded the project using Git.</li></ul></details>
+            <a class="project-link" href="https://github.com/rajasekaran1011/job-application-tracker-api" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+            <p class="subtle">Repository currently private; access can be enabled after review.</p>
+          </div>
+        </article>
+        <article class="project-card" data-tilt>
+          <div class="project-visual data-visual live-project">
+            <div class="mock-header"><span>Petrol Pump Operations</span><span>POWER BI</span></div>
+            <div class="metrics"><div><small>TRANSACTIONS</small><b id="sales-count" data-value="11147">11,147+</b></div><div><small>REVENUE</small><b id="revenue-count" data-value="1.99">₹1.99 Cr</b></div></div>
+            <div class="analytic-flow"><span>Raw data</span><span class="flow-line"></span><span>Clean &amp; model</span><span class="flow-line"></span><span>Visualise</span></div>
+            <div class="bar-display" aria-hidden="true"><div class="bar-stage"><span class="data-bar" style="--height:52%;--n:0"></span><span class="data-bar" style="--height:75%;--n:1"></span><span class="data-bar" style="--height:60%;--n:2"></span><span class="data-bar" style="--height:93%;--n:3"></span><span class="data-bar" style="--height:71%;--n:4"></span><span class="data-bar" style="--height:85%;--n:5"></span></div></div>
+            <div class="metric-list" role="group" aria-label="Analytics focus"><button class="metric-tab active" data-dashboard="fuel" aria-pressed="true">Fuel volume</button><button class="metric-tab" data-dashboard="profit" aria-pressed="false">Profitability</button><button class="metric-tab" data-dashboard="shift" aria-pressed="false">Shift productivity</button></div>
+            <p id="dashboard-detail" aria-live="polite">Monitor fuel sales and stock movements.</p>
+            <span class="visual-caption">Project totals; animated bar shapes are illustrative.</span>
+          </div>
+          <div class="card-content"><div class="project-meta"><span class="type">DATA ANALYTICS</span><span>2026</span></div>
+            <h3>Petrol Pump Sales &amp; Operations Dashboard</h3>
+            <p>Transformed raw operational data into a Power BI dashboard for monitoring revenue, profitability, fuel sales and shift performance.</p>
+            <div class="tags"><span>Python</span><span>Pandas</span><span>SQL</span><span>Power BI</span><span>Power Query</span></div>
+            <details><summary>Implementation highlights</summary><ul><li>Cleaned and validated nine data sheets using Pandas and Power Query.</li><li>Analysed sales transactions with SQL and built dashboard measures.</li><li>Used Power BI to present business performance and operational insights.</li></ul></details>
+            <a class="project-link" href="https://github.com/rajasekaran1011/Petrol-Pump-Sales-and-Operations-Analytics-Dashboard" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="skills-section cine-chapter" data-scene="4"><div class="wrap section">
+      <p class="eyebrow">TECHNICAL TOOLKIT</p><h2>WHAT I DO.</h2>
+      <div class="skills-interaction"><div class="skill-stage" aria-label="Dimensional technology stack"><div class="skill-orbital" aria-hidden="true"><div class="skill-cube"><span class="cube-front">PY</span><span class="cube-back">SQL</span><span class="cube-left">API</span><span class="cube-right">BI</span><span class="cube-top">RB</span><span class="cube-bottom">CODE</span></div><i class="skill-ring ring-one"></i><i class="skill-ring ring-two"></i></div><p id="skill-orb-label">PYTHON / BACKEND</p></div>
+      <div class="skills-grid">
+        <details class="skill-detail" data-skill="python" open><summary>PYTHON &amp; BACKEND DEVELOPMENT</summary><p>Python fundamentals, functions, exceptions, file handling, FastAPI, REST APIs, CRUD, Pydantic and Swagger UI.</p></details>
+        <details class="skill-detail" data-skill="data"><summary>DATABASES &amp; DATA ANALYTICS</summary><p>MySQL, joins, subqueries, aggregation, relational data modelling, Pandas and Power BI.</p></details>
+        <details class="skill-detail" data-skill="workflow"><summary>DEVELOPER WORKFLOW</summary><p>VS Code, Git, GitHub, AI-assisted coding and debugging. Currently learning Flask, Docker and pytest.</p></details>
+      </div></div>
+    </div></section>
+    <section id="about" class="wrap section about cine-chapter" data-scene="5">
+      <div class="about-intro"><p class="eyebrow">ABOUT ME</p><h2>BUSINESS FOUNDATIONS.<br>TECHNICAL CURIOSITY.</h2><p>My commerce background helps me think about the business behind the software. I’m now focused on building reliable backend applications, strengthening my problem-solving abilities and growing as a developer.</p><p>I’m looking for my first professional Python Developer role where I can learn, contribute and work on real-world software.</p></div>
+      <div class="about-details timeline-scene">
+        <article class="timeline-card" data-tilt><span class="timeline-icon" aria-hidden="true">ED</span><span class="about-label">EDUCATION</span><h3>B.Com Corporate Secretaryship</h3><p>St. John's College, Tirunelveli</p><small>2022–2025 · GPA 7.1/10</small></article>
+        <article class="timeline-card" data-tilt><span class="timeline-icon" aria-hidden="true">IBM</span><span class="about-label">CERTIFICATION</span><h3>IBM Data Analytics Professional Certificate</h3><p>Completed</p></article>
+        <article class="timeline-card" data-tilt><span class="timeline-icon" aria-hidden="true">AP</span><span class="about-label">ACADEMIC PROJECT</span><h3>Impact of the Digital Payment System</h3><small>B.Com final-year project · 2025</small></article>
+      </div>
+    </section>
+    <section id="contact" class="wrap section contact cine-chapter" data-scene="6">
+      <canvas id="contact-orbit" aria-hidden="true"></canvas>
+      <div><p class="eyebrow">LET'S CONNECT</p><h2>LET’S BUILD SOMETHING.</h2><p>Interested in backend development, Python, database-driven applications, and technical data roles.</p></div>
+      <div class="contact-actions"><p class="connection-status"><span class="status-dot"></span> AVAILABLE FOR WORK</p><a class="button primary magnetic" href="mailto:rajasekarb869@gmail.com">Email me</a><a class="button secondary magnetic" href="resume.pdf" download="Rajasekar_B_Resume.pdf">Download Resume</a><a class="subtle-link" href="https://www.linkedin.com/in/raja-sekar-b91776296/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Rajasekar B · Tirunelveli, Tamil Nadu</span><span>Built with HTML, CSS &amp; JavaScript</span></footer>
 </body>
 </html>
-<section id="projects" class="section">
-    <h2>MY PROJECTS.</h2>
-    <div class="projects-grid">
-        <article class="project-card">
-            <h3>Job Application Tracker API</h3>
-            <p>REST API for managing job applications using FastAPI and MySQL.</p>
-            <p>Python • FastAPI • MySQL</p>
-            <a class="btn" href="https://github.com/rajasekaran1011/job-application-tracker-api" target="_blank" rel="noopener">View GitHub</a>
-        </article>
-        <article class="project-card">
-            <h3>Petrol Pump Sales &amp; Operations Analytics Dashboard</h3>
-            <p>Analysed 11,147+ transactions and ₹1.99 crore in revenue.</p>
-            <p>Python • SQL • Power BI</p>
-            <a class="btn" href="https://github.com/rajasekaran1011/Petrol-Pump-Sales-and-Operations-Analytics-Dashboard" target="_blank" rel="noopener">View GitHub</a>
-        </article>
-    </div>
-</section>
-<script src="script.js" defer></script>
-<section id="skills" class="section">
-    <h2>MY SKILLS.</h2>
-    <div class="skills-grid">
-        <div>Python</div>
-        <div>FastAPI</div>
-        <div>MySQL</div>
-        <div>REST API</div>
-        <div>Power BI</div>
-        <div>Git &amp; GitHub</div>
-    </div>
-</section>
-
-<section id="about" class="section">
-    <h2>ABOUT ME.</h2>
-    <p>I'm Rajasekar B, a B.Com Corporate Secretaryship graduate from St. John's College, Tirunelveli.</p>
-    <p>I am developing my skills in Python, SQL and backend development. I have completed the IBM Data Analytics Professional Certificate.</p>
-</section>
-
-<section id="contact" class="section">
-    <h2>LET'S CONNECT.</h2>
-    <p>Available for entry-level Python Developer opportunities.</p>
-    <a class="btn" href="mailto:rajasekarb869@gmail.com">Email Me</a>
-    <a class="btn" href="https://github.com/rajasekaran1011">GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/raja-sekar-b91776296/">LinkedIn</a>
-</section>
-<canvas id="particle-canvas" aria-hidden="true"></canvas>

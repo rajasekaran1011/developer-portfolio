@@ -2620,3 +2620,22 @@ body.cinema-off .cinema-layer {
         white-space: nowrap;
     }
 }
+/* The newest project spans both columns on larger screens. */
+.ai-project-card {
+    grid-column: 1 / -1;
+}
+@media (min-width: 701px) {
+    .ai-project-card {
+        display: grid;
+        grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    }
+    .ai-project-card .project-visual {
+        border-bottom: 0;
+        border-right: 1px solid var(--line);
+        min-width: 0;
+    }
+    .ai-project-card .card-content {
+        min-width: 0;
+        border-radius: 0 3px 3px 0;
+    }
+}

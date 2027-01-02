@@ -62,9 +62,9 @@
       <p class="tech-detail" id="tech-detail" aria-live="polite"><strong>Python</strong> — application logic, validation and data processing.</p></div>
       <div class="motion-object"><div class="object-toolbar"><span>LIVE 3D VISUAL</span><button id="motion-toggle" type="button" aria-pressed="false">Pause rotation</button></div><canvas id="tech-model" width="700" height="500" aria-label="Interactive 3D technology model. Use the rotate controls or drag to rotate."></canvas><div class="object-bottom"><span>DRAG TO ROTATE</span><div><button id="rotate-left" type="button" aria-label="Rotate model left">Rotate left</button><button id="rotate-right" type="button" aria-label="Rotate model right">Rotate right</button></div></div></div>
     </section>
-    <div class="wrap"><div class="credential-strip"><span><b>2025</b> B.Com graduate</span><span><b>IBM</b> Data Analytics certified</span><span><b>2</b> featured technical projects</span></div></div>
+    <div class="wrap"><div class="credential-strip"><span><b>2025</b> B.Com graduate</span><span><b>IBM</b> Data Analytics certified</span><span><b>3</b> featured technical projects</span></div></div>
     <section id="projects" class="wrap section cine-chapter" data-scene="3">
-      <div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2>PROJECTS.</h2></div><p>From creating backend endpoints to analysing business data, each project demonstrates a practical skill.</p></div>
+      <div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2>PROJECTS.</h2></div><p>Explore practical projects in backend development, data analytics and AI-powered document Q&A.</p></div>
       <div class="projects-grid">
         <article class="project-card" data-tilt>
           <div class="project-visual api-visual live-project">
@@ -103,6 +103,26 @@
             <a class="project-link" href="https://github.com/rajasekaran1011/Petrol-Pump-Sales-and-Operations-Analytics-Dashboard" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
           </div>
         </article>
+        <article class="project-card ai-project-card" data-tilt>
+          <div class="project-visual api-visual live-project">
+            <div class="mock-header"><span>AI Document Assistant</span><span>AI Q&amp;A</span></div>
+            <div class="api-stage">
+              <div class="api-pipeline" aria-hidden="true"><span>PDF</span><i></i><span>SEARCH</span><i></i><span>AI ANSWER</span></div>
+              <div class="api-result" id="ai-demo-result" aria-live="polite"><span id="ai-demo-source">PAGE 2 · REFUND POLICY</span><code id="ai-demo-answer">Refunds are processed within 7 business days.</code></div>
+            </div>
+            <div class="metric-list" role="group" aria-label="Sample document questions"><button class="metric-tab active" data-ai-question="refund" aria-pressed="true">Refund time</button><button class="metric-tab" data-ai-question="dispatch" aria-pressed="false">Dispatch time</button><button class="metric-tab" data-ai-question="unrelated" aria-pressed="false">Unrelated question</button></div>
+            <span class="visual-caption">Illustrative answers from a fictional document. Try the live demo below.</span>
+          </div>
+          <div class="card-content"><div class="project-meta"><span class="type">AI &amp; BACKEND DEVELOPMENT</span><span>Jan 2027</span></div>
+            <h3>AI Document Assistant</h3>
+            <p>Built a document Q&amp;A application that retrieves relevant PDF passages and generates answers with page-level sources. Runs with local Ollama or a deployed cloud demo.</p>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>pypdf</span><span>Ollama</span><span>Cloudflare Workers AI</span><span>Render</span></div>
+            <details><summary>Implementation highlights</summary><ul><li>Extracted text from PDFs and implemented keyword-based document retrieval.</li><li>Integrated Ollama (Qwen 2.5) for local answers and page-level source references.</li><li>Deployed a sample-document cloud demo with Cloudflare Workers AI on Render; tested relevant and unrelated questions.</li></ul></details>
+            <a class="project-link" href="https://ai-document-assistant-o8xq.onrender.com/ui" target="_blank" rel="noopener noreferrer">Try the live demo</a>
+            <p><a class="project-link" href="https://github.com/rajasekaran1011/ai-document-assistant" target="_blank" rel="noopener noreferrer">View GitHub repository</a></p>
+            <p class="subtle">Demo uses a fictional document. Free hosting may take a minute to wake up.</p>
+          </div>
+        </article>
       </div>
     </section>
     <section id="skills" class="skills-section cine-chapter" data-scene="4"><div class="wrap section">
@@ -111,7 +131,7 @@
       <div class="skills-grid">
         <details class="skill-detail" data-skill="python" open><summary>PYTHON &amp; BACKEND DEVELOPMENT</summary><p>Python fundamentals, functions, exceptions, file handling, FastAPI, REST APIs, CRUD, Pydantic and Swagger UI.</p></details>
         <details class="skill-detail" data-skill="data"><summary>DATABASES &amp; DATA ANALYTICS</summary><p>MySQL, joins, subqueries, aggregation, relational data modelling, Pandas and Power BI.</p></details>
-        <details class="skill-detail" data-skill="workflow"><summary>DEVELOPER WORKFLOW</summary><p>VS Code, Git, GitHub, AI-assisted coding and debugging. Currently learning Flask, Docker and pytest.</p></details>
+        <details class="skill-detail" data-skill="workflow"><summary>DEVELOPER WORKFLOW</summary><p>VS Code, Git, GitHub, pypdf, Ollama, Cloudflare Workers AI, Render, AI-assisted coding and debugging. Currently learning Flask, Docker and pytest.</p></details>
       </div></div>
     </div></section>
     <section id="about" class="wrap section about cine-chapter" data-scene="5">

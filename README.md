@@ -19,6 +19,7 @@ An interactive personal portfolio showcasing my Python development, backend and 
 ## Featured Projects
 - Job Application Tracker API (Python, FastAPI, MySQL)
 - Petrol Pump Sales & Operations Analytics Dashboard (Python, SQL, Power BI)
+- [AI Document Assistant](https://github.com/rajasekaran1011/ai-document-assistant) (Python, FastAPI, pypdf, Ollama, Cloudflare Workers AI, Render) — [Live demo](https://ai-document-assistant-o8xq.onrender.com/ui)
 
 ## Run Locally
 Open index.html in a browser or serve the project using a local HTTP server.

@@ -31,9 +31,9 @@
  profit:{detail:'Understand revenue and profitability through dashboard measures.',heights:[42,60,78,88,67,96]},
  shift:{detail:'Compare shift productivity and operational performance.',heights:[87,69,95,54,80,73]}
  };
- $$('.metric-tab').forEach(btn=>btn.addEventListener('click',()=>{
+ $$('.metric-tab[data-dashboard]').forEach(btn=>btn.addEventListener('click',()=>{
   const lens=dataLenses[btn.dataset.dashboard];
-  $$('.metric-tab').forEach(x=>{x.classList.toggle('active',x===btn);x.setAttribute('aria-pressed',String(x===btn))});
+  $$('.metric-tab[data-dashboard]').forEach(x=>{x.classList.toggle('active',x===btn);x.setAttribute('aria-pressed',String(x===btn))});
   $('#dashboard-detail').textContent=lens.detail;$$('.data-bar').forEach((bar,i)=>bar.style.setProperty('--height',lens.heights[i]+'%'));
  }));
  if(!reduced&&'IntersectionObserver' in window){
@@ -48,6 +48,19 @@
    };requestAnimationFrame(frame);
   },{threshold:.15});observer.observe(metrics);
  }
+ // Project 3: illustrative document Q&A with source references.
+ const aiAnswers={
+  refund:['PAGE 2 · REFUND POLICY','Refunds are processed within 7 business days.'],
+  dispatch:['PAGE 1 · SHIPPING POLICY','Orders are dispatched within two business days.'],
+  unrelated:['NO MATCHING SOURCE','No relevant information found in the document.']
+ };
+ const aiResult=$('#ai-demo-result');
+ $$('[data-ai-question]').forEach(btn=>btn.addEventListener('click',()=>{
+  const answer=aiAnswers[btn.dataset.aiQuestion];
+  $$('[data-ai-question]').forEach(x=>{x.classList.toggle('active',x===btn);x.setAttribute('aria-pressed',String(x===btn))});
+  $('#ai-demo-source').textContent=answer[0];$('#ai-demo-answer').textContent=answer[1];
+  aiResult.classList.remove('burst');void aiResult.offsetHeight;aiResult.classList.add('burst');
+ }));
  // Skills: each accordion changes the 3D engine's focus and light.
  const skillNames={python:['PYTHON / BACKEND','#8ca5ff'],data:['SQL / ANALYTICS','#62ead4'],workflow:['GIT / DEVELOPMENT','#a8b9ff']};
  $$('.skill-detail[data-skill]').forEach(detail=>detail.addEventListener('toggle',()=>{
